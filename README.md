@@ -4,10 +4,6 @@
 
 Ce TP met en place une architecture pilotée par les événements autour de consultations de pages. Un Producer publie des événements dans les topics d'un broker Kafka et un Consumer les reçoit de manière asynchrone. Kafka conserve les flux d'événements ; Kafka Streams permet ensuite de les filtrer et de les compter en continu.
 
-Le projet reprend l'organisation et les fonctionnalités du [dépôt de référence](https://github.com/zouharidyaeerrahmane/kafka-spring-cloud-stream), dans une seule application Spring Boot. Le package racine est adapté en `ma.enset.kafkaspringcloudstream`.
-
-Ressources fournies : [cours EDA](https://www.youtube.com/watch?v=6O5dQi3l-hU), [partie pratique](https://www.youtube.com/watch?v=8uY7JE_X_Fw) et [Kafka avec Docker](https://developer.confluent.io/quickstart/kafka-docker/). Les transcriptions vidéo n'étaient pas accessibles automatiquement ; l'analyse complète du code du dépôt a servi de référence pour la réalisation.
-
 ## 1. Installation et test de Kafka
 
 ### Installation et démarrage local
